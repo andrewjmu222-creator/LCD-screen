@@ -1,0 +1,1639 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+                              ./segmentlcd.o (abs)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o (exit)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__sread)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o (memset)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_close_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o) (errno)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o) (_impure_ptr)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_lseek_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_read_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_write_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o (__libc_init_array)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+                              ./segmentlcd.o (strlen)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o) (_free_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_malloc_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o) (__malloc_lock)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fflush_r)
+c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+                              c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+ .text          0x00000000        0x0 ./app.o
+ .data          0x00000000        0x0 ./app.o
+ .bss           0x00000000        0x0 ./app.o
+ .text          0x00000000        0x0 ./em_lcd.o
+ .data          0x00000000        0x0 ./em_lcd.o
+ .bss           0x00000000        0x0 ./em_lcd.o
+ .text.LCD_UpdateCtrl
+                0x00000000       0x14 ./em_lcd.o
+ .text.LCD_FrameCountInit
+                0x00000000       0x50 ./em_lcd.o
+ .text.LCD_AnimInit
+                0x00000000       0x58 ./em_lcd.o
+ .text.LCD_ContrastSet
+                0x00000000       0x2c ./em_lcd.o
+ .text.LCD_BiasSet
+                0x00000000       0x14 ./em_lcd.o
+ .text.LCD_BiasSegmentSet
+                0x00000000       0xe8 ./em_lcd.o
+ .text.LCD_BiasComSet
+                0x00000000       0x40 ./em_lcd.o
+ .text          0x00000000        0x0 ./main.o
+ .data          0x00000000        0x0 ./main.o
+ .bss           0x00000000        0x0 ./main.o
+ .text          0x00000000        0x0 ./segmentlcd.o
+ .data          0x00000000        0x0 ./segmentlcd.o
+ .bss           0x00000000        0x0 ./segmentlcd.o
+ .text.SegmentLCD_AllOn
+                0x00000000       0xcc ./segmentlcd.o
+ .text.SegmentLCD_Block
+                0x00000000       0xb4 ./segmentlcd.o
+ .text.SegmentLCD_Disable
+                0x00000000       0x30 ./segmentlcd.o
+ .text.SegmentLCD_Symbol
+                0x00000000       0x28 ./segmentlcd.o
+ .text.SegmentLCD_UnsignedHex
+                0x00000000       0x7c ./segmentlcd.o
+ .text.SegmentLCD_LowerHex
+                0x00000000       0x42 ./segmentlcd.o
+ .rodata.SegmentLCD_LowerNumber.str1.1
+                0x00000000        0x8 ./segmentlcd.o
+ .text.SegmentLCD_LowerNumber
+                0x00000000       0x88 ./segmentlcd.o
+ .text.SegmentLCD_segCnt
+                0x00000000       0xb4 ./segmentlcd.o
+ .text.SegmentLCD_ARing
+                0x00000000       0x1c ./segmentlcd.o
+ .text.SegmentLCD_Battery
+                0x00000000       0x28 ./segmentlcd.o
+ .text.SegmentLCD_EnergyMode
+                0x00000000       0x1c ./segmentlcd.o
+ .rodata.CSWTCH.37
+                0x00000000        0xf ./segmentlcd.o
+ .rodata.CSWTCH.36
+                0x00000000        0xf ./segmentlcd.o
+ .rodata.Blocks
+                0x00000000        0x8 ./segmentlcd.o
+ .rodata        0x00000000       0x40 ./segmentlcd.o
+ .text          0x00000000        0x0 ./autogen/sl_board_default_init.o
+ .data          0x00000000        0x0 ./autogen/sl_board_default_init.o
+ .bss           0x00000000        0x0 ./autogen/sl_board_default_init.o
+ .text          0x00000000        0x0 ./autogen/sl_device_init_clocks.o
+ .data          0x00000000        0x0 ./autogen/sl_device_init_clocks.o
+ .bss           0x00000000        0x0 ./autogen/sl_device_init_clocks.o
+ .text          0x00000000        0x0 ./autogen/sl_event_handler.o
+ .data          0x00000000        0x0 ./autogen/sl_event_handler.o
+ .bss           0x00000000        0x0 ./autogen/sl_event_handler.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_enable_vcom
+                0x00000000       0x12 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_disable_vcom
+                0x00000000       0x12 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_enable_display
+                0x00000000        0x4 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_disable_display
+                0x00000000        0x4 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .rodata.sl_board_enable_sensor.str1.1
+                0x00000000       0x5a ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_enable_sensor
+                0x00000000       0x54 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_disable_sensor
+                0x00000000       0x60 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_enable_memory
+                0x00000000       0x28 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_disable_memory
+                0x00000000       0x28 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_enable_oscillator
+                0x00000000       0x1c ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text.sl_board_disable_oscillator
+                0x00000000       0x1c ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .text.SystemLFRCOClockGet
+                0x00000000        0x6 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .text.SystemULFRCOClockGet
+                0x00000000        0x6 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .text.SystemLFXOClockGet
+                0x00000000        0xc ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .text.SystemLFXOClockSet
+                0x00000000       0x1c ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._close   0x00000000        0x6 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._fstat   0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._getpid  0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._isatty  0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._kill    0x00000000        0x6 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._lseek   0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._read    0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._write   0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text._gettimeofday
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .text.sl_memory_get_stack_region
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .text.sl_memory_get_heap_region
+                0x00000000       0x14 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .text._sbrk    0x00000000       0x20 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .data.heap_end.0
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.auxClkGet
+                0x00000000       0x90 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_AUXHFRCOBandGet
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_AUXHFRCOBandSet
+                0x00000000       0x78 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_Calibrate
+                0x00000000       0x74 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_CalibrateConfig
+                0x00000000       0xa0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_CalibrateCountGet
+                0x00000000       0x20 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_ClockDivGet
+                0x00000000       0xe0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.lfClkGet
+                0x00000000       0xc4 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_ClockFreqGet
+                0x00000000      0x194 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.sli_em_cmu_SetHFLEConfigSystemCoreClock
+                0x00000000        0xe ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.sli_em_cmu_SetHFLEConfigHFClock
+                0x00000000        0xe ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_LF_ClockPrecisionGet
+                0x00000000       0x18 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HF_ClockPrecisionGet
+                0x00000000       0x18 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_FreezeEnable
+                0x00000000       0x18 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HFRCOBandGet
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HFRCOBandSet
+                0x00000000       0xac ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HFRCOStartupDelayGet
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HFRCOStartupDelaySet
+                0x00000000       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_LCDClkFDIVGet
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_LFXOPrecisionGet
+                0x00000000        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_HFXOPrecisionGet
+                0x00000000        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.sli_em_cmu_HFClockSelectLFOsc
+                0x00000000       0x5c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.sli_em_cmu_HFClockSelectHFRCO
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_OscillatorTuningGet
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_OscillatorTuningSet
+                0x00000000       0x84 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_PCNTClockExternalGet
+                0x00000000       0x38 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.CMU_PCNTClockExternalSet.str1.1
+                0x00000000       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_PCNTClockExternalSet
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.__NVIC_GetPriority
+                0x00000000       0x24 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_CriticalDisableIrq
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_CriticalEnableIrq
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_YieldCritical
+                0x00000000       0x12 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_AtomicDisableIrq
+                0x00000000        0x8 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_AtomicEnableIrq
+                0x00000000        0x8 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_EnterAtomic
+                0x00000000        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_ExitAtomic
+                0x00000000        0x6 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_YieldAtomic
+                0x00000000       0x18 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_EnterNvicMask
+                0x00000000       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_NvicDisableMask
+                0x00000000       0x20 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_NvicEnableMask
+                0x00000000       0x20 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_YieldNvicMask
+                0x00000000       0x34 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .rodata.CORE_NvicMaskSetIRQ.str1.1
+                0x00000000       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_NvicMaskSetIRQ
+                0x00000000       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_NvicMaskClearIRQ
+                0x00000000       0x34 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_InIrqContext
+                0x00000000       0x14 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_IrqIsDisabled
+                0x00000000       0x1a ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_GetNvicEnabledMask
+                0x00000000       0x20 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_GetNvicMaskDisableState
+                0x00000000       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_NvicIRQDisabled
+                0x00000000       0x34 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_IrqIsBlocked
+                0x00000000       0x6c ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_GetNvicRamTableHandler
+                0x00000000       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_SetNvicRamTableHandler
+                0x00000000       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text.CORE_InitNvicVectorTable
+                0x00000000       0xcc ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.getErrataFixEmuE107En
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.emState.part.0
+                0x00000000       0x68 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.emState.constprop.0
+                0x00000000       0x24 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EM23Init
+                0x00000000       0x1c ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EM23PresleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EFPEM23PresleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EM23PostsleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EFPEM23PostsleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EnterEM2
+                0x00000000       0x78 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EnterEM3
+                0x00000000       0x8c ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_Save
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_Restore
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EM4PresleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EFPEM4PresleepHook
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EnterEM4
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_EnterEM4Wait
+                0x00000000        0x6 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_MemPwrDown
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_RamPowerDown
+                0x00000000       0x54 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_RamPowerUp
+                0x00000000        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_UpdateOscConfig
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_BUPDInit
+                0x00000000       0x70 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .rodata.EMU_BUThresholdSet.str1.1
+                0x00000000       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_BUThresholdSet
+                0x00000000       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_BUThresRangeSet
+                0x00000000       0x50 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_BUStatEnSet
+                0x00000000       0x14 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text.EMU_BUEnableSet
+                0x00000000       0x14 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .bss.hfClock.0
+                0x00000000        0x1 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .bss.cmuStatus.1
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .rodata.GPIO_PinOutSet.str1.1
+                0x00000000       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_PinOutSet
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_PinOutClear
+                0x00000000       0x3c ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.BUS_RegMaskedWrite
+                0x00000000       0x1e ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .rodata.GPIO_DbgLocationSet.str1.1
+                0x00000000       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_DbgLocationSet
+                0x00000000       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_DriveModeSet
+                0x00000000       0x34 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .rodata.GPIO_ExtIntConfig.str1.1
+                0x00000000       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_ExtIntConfig
+                0x00000000       0xc8 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_PinModeSet
+                0x00000000       0x90 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_PinModeGet
+                0x00000000       0x48 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text.GPIO_EM4EnablePinWakeup
+                0x00000000       0x60 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .rodata.CSWTCH.36
+                0x00000000        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_info    0x00000000      0xaa9 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_abbrev  0x00000000      0x2f6 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_loc     0x00000000      0x94d ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_aranges
+                0x00000000       0x60 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_ranges  0x00000000      0x120 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_line    0x00000000      0x715 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_str     0x00000000      0x603 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .comment       0x00000000       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .debug_frame   0x00000000      0x134 ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .ARM.attributes
+                0x00000000       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .ram           0x00000000       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_Init
+                0x00000000       0x60 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_Deinit
+                0x00000000       0x14 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_ExecConfigSet
+                0x00000000       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_LoadVerifyAddress
+                0x00000000       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .rodata.MSC_LoadWriteData.str1.1
+                0x00000000       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_LoadWriteData
+                0x00000000      0x100 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_WriteWordI
+                0x00000000       0xb8 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_ErasePage
+                0x00000000       0xac ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_WriteWord
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text.MSC_WriteWordFast
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_info    0x00000000      0x94c ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_abbrev  0x00000000      0x284 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_loc     0x00000000      0x71a ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_aranges
+                0x00000000       0x68 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_ranges  0x00000000       0x58 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_line    0x00000000      0x8fd ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_str     0x00000000      0x714 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .comment       0x00000000       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .debug_frame   0x00000000       0xf4 ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .ARM.attributes
+                0x00000000       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetCalibrationValue
+                0x00000000       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetSecurityCapability
+                0x00000000        0x4 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetUnique
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetSRAMBaseAddress
+                0x00000000        0x6 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetSRAMSize
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetFlashSize
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetFlashPageSize
+                0x00000000       0x28 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetPartNumber
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text.SYSTEM_GetCalibrationTemperature
+                0x00000000       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .text          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+ .data          0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+ .bss           0x00000000        0x0 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x3c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xac c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x90 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000       0xf0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x4c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x100 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .text          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+ .data          0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+ .bss           0x00000000        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00100000         xr
+RAM              0x20000000         0x00020000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+START GROUP
+LOAD ./app.o
+LOAD ./em_lcd.o
+LOAD ./main.o
+LOAD ./segmentlcd.o
+LOAD ./autogen/sl_board_default_init.o
+LOAD ./autogen/sl_device_init_clocks.o
+LOAD ./autogen/sl_event_handler.o
+LOAD ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+LOAD ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+LOAD ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+LOAD ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+LOAD ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+LOAD ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+LOAD ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_gpio.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_msc.o
+LOAD ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+LOAD ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+LOAD ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+LOAD ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+LOAD ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+LOAD ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+LOAD ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libstdc++_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libstdc++_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libm.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a
+START GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libg_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+LOAD c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+
+.text           0x00000000     0x1b50
+                0x00000000                linker_vectors_begin = .
+ *(.vectors)
+ .vectors       0x00000000       0xdc ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+                0x00000000                __Vectors
+                0x000000dc                linker_vectors_end = .
+                0x000000dc                __Vectors_End = .
+                0x000000dc                __Vectors_Size = (__Vectors_End - __Vectors)
+                0x000000dc                linker_code_begin = .
+ *(SORT_BY_ALIGNMENT(.text*))
+ .text.deregister_tm_clones
+                0x000000dc       0x1c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.register_tm_clones
+                0x000000f8       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x0000011c       0x28 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.frame_dummy
+                0x00000144       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text          0x00000168       0x7c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+                0x00000168                _stack_init
+                0x00000170                _start
+                0x00000170                _mainCRTStartup
+ .text._Z8app_initv
+                0x000001e4       0x24 ./app.o
+                0x000001e4                app_init()
+ .text._Z18app_process_actionv
+                0x00000208       0x34 ./app.o
+                0x00000208                app_process_action()
+ .text.BUS_RegBitWrite
+                0x0000023c       0x2c ./em_lcd.o
+ .text.LCD_Init
+                0x00000268       0x50 ./em_lcd.o
+                0x00000268                LCD_Init
+ .text.LCD_VLCDSelect
+                0x000002b8       0x1c ./em_lcd.o
+                0x000002b8                LCD_VLCDSelect
+ .text.LCD_SegmentRangeEnable
+                0x000002d4       0x18 ./em_lcd.o
+                0x000002d4                LCD_SegmentRangeEnable
+ .text.LCD_SegmentSet
+                0x000002ec      0x130 ./em_lcd.o
+                0x000002ec                LCD_SegmentSet
+ .text.LCD_SegmentSetLow
+                0x0000041c       0xb8 ./em_lcd.o
+                0x0000041c                LCD_SegmentSetLow
+ .text.LCD_SegmentSetHigh
+                0x000004d4       0xa8 ./em_lcd.o
+                0x000004d4                LCD_SegmentSetHigh
+ .text.LCD_VBoostSet
+                0x0000057c       0x14 ./em_lcd.o
+                0x0000057c                LCD_VBoostSet
+ .text.LCD_SyncBusyDelay
+                0x00000590       0x10 ./segmentlcd.o
+ .text.SegmentLCD_AllOff
+                0x000005a0       0xac ./segmentlcd.o
+                0x000005a0                SegmentLCD_AllOff
+ .text.SegmentLCD_AlphaNumberOff
+                0x0000064c       0xa8 ./segmentlcd.o
+                0x0000064c                SegmentLCD_AlphaNumberOff
+ .text.SegmentLCD_Init
+                0x000006f4       0xac ./segmentlcd.o
+                0x000006f4                SegmentLCD_Init
+ .text.SegmentLCD_Number
+                0x000007a0       0xc4 ./segmentlcd.o
+                0x000007a0                SegmentLCD_Number
+ .text.SegmentLCD_Write
+                0x00000864       0x7c ./segmentlcd.o
+                0x00000864                SegmentLCD_Write
+ .text.sl_device_init_clocks
+                0x000008e0       0x50 ./autogen/sl_device_init_clocks.o
+                0x000008e0                sl_device_init_clocks
+ .text.sl_platform_init
+                0x00000930       0x68 ./autogen/sl_event_handler.o
+                0x00000930                sl_platform_init
+ .text.sl_board_init
+                0x00000998       0x18 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+                0x00000998                sl_board_init
+ .text.sl_board_preinit
+                0x000009b0        0xc ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+                0x000009b0                sl_board_preinit
+ .text.Reset_Handler
+                0x000009bc       0x60 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+                0x000009bc                Reset_Handler
+ .text.SystemMaxCoreClockGet
+                0x00000a1c        0x8 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000a1c                SystemMaxCoreClockGet
+ .text.SystemHFClockGet
+                0x00000a24       0xc8 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000a24                SystemHFClockGet
+ .text.SystemCoreClockGet
+                0x00000aec       0x20 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000aec                SystemCoreClockGet
+ .text.SystemHFXOClockGet
+                0x00000b0c        0xc ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000b0c                SystemHFXOClockGet
+ .text.SystemHFXOClockSet
+                0x00000b18       0x1c ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000b18                SystemHFXOClockSet
+ .text.SystemInit
+                0x00000b34       0x10 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x00000b34                SystemInit
+ .text.CMU_DivToLog2
+                0x00000b44       0x2c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.syncReg  0x00000b70       0x14 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.maxFreqHfle
+                0x00000b84       0x64 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.setHfLeConfig
+                0x00000be8       0x40 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.flashWaitStateControl.constprop.0
+                0x00000c28       0x64 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.flashWaitStateMax
+                0x00000c8c       0x24 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .text.CMU_UpdateWaitStates
+                0x00000cb0       0x20 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00000cb0                CMU_UpdateWaitStates
+ .text.CMU_ClockDivSet
+                0x00000cd0      0x238 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00000cd0                CMU_ClockDivSet
+ .text.CMU_ClockEnable
+                0x00000f08       0x98 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00000f08                CMU_ClockEnable
+ .text.CMU_ClockSelectGet
+                0x00000fa0       0xc8 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00000fa0                CMU_ClockSelectGet
+ .text.CMU_HFXOInit
+                0x00001068       0x4c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00001068                CMU_HFXOInit
+ .text.CMU_LCDClkFDIVSet
+                0x000010b4       0x34 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x000010b4                CMU_LCDClkFDIVSet
+ .text.CMU_LFXOInit
+                0x000010e8       0x70 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x000010e8                CMU_LFXOInit
+ .text.CMU_LFXOPrecisionSet
+                0x00001158        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00001158                CMU_LFXOPrecisionSet
+ .text.CMU_HFXOPrecisionSet
+                0x00001164        0xc ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00001164                CMU_HFXOPrecisionSet
+ .text.CMU_OscillatorEnable
+                0x00001170       0x58 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00001170                CMU_OscillatorEnable
+ .text.sli_em_cmu_HFClockSelectHFXO
+                0x000011c8       0x5c ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x000011c8                sli_em_cmu_HFClockSelectHFXO
+ .text.CMU_ClockSelectSet
+                0x00001224      0x1c0 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x00001224                CMU_ClockSelectSet
+ .text.EMU_EM4Init
+                0x000013e4       0x30 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+                0x000013e4                EMU_EM4Init
+ .text.SYSTEM_ChipRevisionGet
+                0x00001414       0x50 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+                0x00001414                SYSTEM_ChipRevisionGet
+ .text.SYSTEM_GetProdRev
+                0x00001464       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+                0x00001464                SYSTEM_GetProdRev
+ .text.SYSTEM_GetFamily
+                0x00001474       0x10 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+                0x00001474                SYSTEM_GetFamily
+ .text.sl_device_init_emu
+                0x00001484       0x20 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+                0x00001484                sl_device_init_emu
+ .text.sl_device_init_hfxo
+                0x000014a4       0x2c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+                0x000014a4                sl_device_init_hfxo
+ .text.sl_device_init_nvic
+                0x000014d0       0x3c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+                0x000014d0                sl_device_init_nvic
+ .text.exit     0x0000150c       0x24 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+                0x0000150c                exit
+ .text.__libc_init_array
+                0x00001530       0x48 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                0x00001530                __libc_init_array
+ .text.startup.main
+                0x00001578       0x14 ./main.o
+                0x00001578                main
+ .text.SegmentLCD_NumberOff
+                0x0000158c       0x4c ./segmentlcd.o
+                0x0000158c                SegmentLCD_NumberOff
+ .text.sl_board_default_init
+                0x000015d8        0x2 ./autogen/sl_board_default_init.o
+                0x000015d8                sl_board_default_init
+ .text.sl_driver_init
+                0x000015da        0x2 ./autogen/sl_event_handler.o
+                0x000015da                sl_driver_init
+ .text.sl_service_init
+                0x000015dc        0x4 ./autogen/sl_event_handler.o
+                0x000015dc                sl_service_init
+ .text.sl_stack_init
+                0x000015e0        0x2 ./autogen/sl_event_handler.o
+                0x000015e0                sl_stack_init
+ .text.sl_internal_app_init
+                0x000015e2        0x2 ./autogen/sl_event_handler.o
+                0x000015e2                sl_internal_app_init
+ .text.sl_platform_process_action
+                0x000015e4        0x2 ./autogen/sl_event_handler.o
+                0x000015e4                sl_platform_process_action
+ .text.sl_service_process_action
+                0x000015e6        0x2 ./autogen/sl_event_handler.o
+                0x000015e6                sl_service_process_action
+ .text.sl_stack_process_action
+                0x000015e8        0x2 ./autogen/sl_event_handler.o
+                0x000015e8                sl_stack_process_action
+ .text.sl_internal_app_process_action
+                0x000015ea        0x2 ./autogen/sl_event_handler.o
+                0x000015ea                sl_internal_app_process_action
+ .text.sl_board_configure_vcom
+                0x000015ec        0x4 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+                0x000015ec                sl_board_configure_vcom
+ .text.Default_Handler
+                0x000015f0        0x2 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+                0x000015f0                TIMER2_IRQHandler
+                0x000015f0                DebugMon_Handler
+                0x000015f0                USART0_TX_IRQHandler
+                0x000015f0                I2C0_IRQHandler
+                0x000015f0                HardFault_Handler
+                0x000015f0                LEUART1_IRQHandler
+                0x000015f0                SysTick_Handler
+                0x000015f0                USART1_RX_IRQHandler
+                0x000015f0                PendSV_Handler
+                0x000015f0                NMI_Handler
+                0x000015f0                I2C1_IRQHandler
+                0x000015f0                TIMER3_IRQHandler
+                0x000015f0                USART1_TX_IRQHandler
+                0x000015f0                MSC_IRQHandler
+                0x000015f0                ADC0_IRQHandler
+                0x000015f0                UsageFault_Handler
+                0x000015f0                LEUART0_IRQHandler
+                0x000015f0                GPIO_EVEN_IRQHandler
+                0x000015f0                UART0_TX_IRQHandler
+                0x000015f0                UART1_TX_IRQHandler
+                0x000015f0                RTC_IRQHandler
+                0x000015f0                TIMER0_IRQHandler
+                0x000015f0                LCD_IRQHandler
+                0x000015f0                PCNT2_IRQHandler
+                0x000015f0                UART0_RX_IRQHandler
+                0x000015f0                LETIMER0_IRQHandler
+                0x000015f0                TIMER1_IRQHandler
+                0x000015f0                USART2_RX_IRQHandler
+                0x000015f0                Default_Handler
+                0x000015f0                EMU_IRQHandler
+                0x000015f0                PCNT0_IRQHandler
+                0x000015f0                sl_app_properties
+                0x000015f0                USB_IRQHandler
+                0x000015f0                BURTC_IRQHandler
+                0x000015f0                PCNT1_IRQHandler
+                0x000015f0                ACMP0_IRQHandler
+                0x000015f0                USART0_RX_IRQHandler
+                0x000015f0                MemManage_Handler
+                0x000015f0                SVC_Handler
+                0x000015f0                DAC0_IRQHandler
+                0x000015f0                UART1_RX_IRQHandler
+                0x000015f0                CMU_IRQHandler
+                0x000015f0                EBI_IRQHandler
+                0x000015f0                GPIO_ODD_IRQHandler
+                0x000015f0                LESENSE_IRQHandler
+                0x000015f0                AES_IRQHandler
+                0x000015f0                VCMP_IRQHandler
+                0x000015f0                DMA_IRQHandler
+                0x000015f0                BusFault_Handler
+                0x000015f0                USART2_TX_IRQHandler
+ .text.assertEFM
+                0x000015f2        0x2 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+                0x000015f2                assertEFM
+ .text._exit    0x000015f4        0x2 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+                0x000015f4                _exit
+ .text.CORE_EnterCritical
+                0x000015f6        0x8 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+                0x000015f6                CORE_EnterCritical
+ .text.CORE_ExitCritical
+                0x000015fe        0x6 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+                0x000015fe                CORE_ExitCritical
+ .text.sl_device_init_lfxo
+                0x00001604       0x22 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+                0x00001604                sl_device_init_lfxo
+ .text.sl_system_init
+                0x00001626       0x1a ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+                0x00001626                sl_system_init
+ .text.sl_system_process_action
+                0x00001640       0x16 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+                0x00001640                sl_system_process_action
+ .text.abs      0x00001656        0x8 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+                0x00001656                abs
+ .text.memset   0x0000165e       0x10 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x0000165e                memset
+ .text          0x0000166e       0x10 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+                0x0000166e                strlen
+                0x00001680                . = ALIGN (0x20)
+ *fill*         0x0000167e        0x2 
+                0x00001680                linker_code_end = .
+ *(.init)
+ .init          0x00001680        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+                0x00001680                _init
+ .init          0x00001684        0x8 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x0000168c        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+                0x0000168c                _fini
+ .fini          0x00001690        0x8 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+                0x00001698                __code_classification_validator_start__ = .
+                0x000016b8                . = (. + 0x20)
+ *fill*         0x00001698       0x20 
+ *(code_classification_validator)
+                0x000016c0                . = ALIGN (0x20)
+ *fill*         0x000016b8        0x8 
+                0x000016c0                __code_classification_validator_end__ = .
+ *(.rodata*)
+ .rodata._Z8app_initv.str1.1
+                0x000016c0        0x6 ./app.o
+ .rodata.BUS_RegBitWrite.str1.1
+                0x000016c6       0x4b ./em_lcd.o
+ .rodata.LCD_Init.str1.1
+                0x00001711       0x4b ./em_lcd.o
+ .rodata.lcdInit
+                0x0000175c       0x14 ./segmentlcd.o
+ .rodata.Segment_Numbers
+                0x00001770       0x22 ./segmentlcd.o
+ .rodata.Segment_Alphabet
+                0x00001792       0xb8 ./segmentlcd.o
+ .rodata.EFM_Display
+                0x0000184a      0x1fe ./segmentlcd.o
+ .rodata.CMU_DivToLog2.str1.1
+                0x00001a48       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.auxClkGet.str1.1
+                0x00001a93       0x4b ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.CSWTCH.62
+                0x00001ade        0xa ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.CSWTCH.61
+                0x00001ae8        0xa ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.CSWTCH.60
+                0x00001af2        0x5 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .rodata.SYSTEM_ChipRevisionGet.str1.1
+                0x00001af7       0x4e ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .rodata        0x00001b45        0x5 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .rodata        0x00001b4a        0x4 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ *(.eh_frame*)
+ *fill*         0x00001b4e        0x2 
+ .eh_frame      0x00001b50        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.glue_7         0x00001b50        0x0
+ .glue_7        0x00001b50        0x0 linker stubs
+
+.glue_7t        0x00001b50        0x0
+ .glue_7t       0x00001b50        0x0 linker stubs
+
+.vfp11_veneer   0x00001b50        0x0
+ .vfp11_veneer  0x00001b50        0x0 linker stubs
+
+.v4_bx          0x00001b50        0x0
+ .v4_bx         0x00001b50        0x0 linker stubs
+
+.iplt           0x00001b50        0x0
+ .iplt          0x00001b50        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x00001b50                __exidx_start = .
+
+.ARM.exidx      0x00001b50        0x8
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+ .ARM.exidx     0x00001b50        0x8 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+                                 0x10 (size before relaxing)
+                0x00001b58                __exidx_end = .
+
+.rel.dyn        0x00001b58        0x0
+ .rel.iplt      0x00001b58        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.copy.table     0x00001b58        0xc
+                0x00001b58                . = ALIGN (0x4)
+                0x00001b58                __copy_table_start__ = .
+                0x00001b58        0x4 LONG 0x1b64 __etext
+                0x00001b5c        0x4 LONG 0x20001000 __data_start__
+                0x00001b60        0x4 LONG 0x6 ((__data_end__ - __data_start__) / 0x4)
+                0x00001b64                __copy_table_end__ = .
+
+.zero.table     0x00001b64        0x0
+                0x00001b64                . = ALIGN (0x4)
+                0x00001b64                __zero_table_start__ = .
+                0x00001b64                __zero_table_end__ = .
+                0x00001b64                __etext = .
+                0x20000000                . = ORIGIN (RAM)
+
+.stack          0x20000000     0x1000
+                0x20000000                __StackLimit = .
+ *(.stack*)
+ .stack         0x20000000     0x1000 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+                0x20001000                . = ALIGN (0x4)
+                0x20001000                __StackTop = .
+                0x20001000                PROVIDE (__stack = __StackTop)
+
+.noinit
+ *(.noinit*)
+
+.data           0x20001000       0x18 load address 0x00001b64
+                0x20001000                . = ALIGN (0x4)
+                0x20001000                __data_start__ = .
+ *(vtable)
+ *(SORT_BY_ALIGNMENT(.data*))
+ .data.SystemCoreClock
+                0x20001000        0x4 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                0x20001000                SystemCoreClock
+ .data.SystemLFXOClock
+                0x20001004        0x4 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .data.SystemHFXOClock
+                0x20001008        0x4 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .data.hfxo_precision
+                0x2000100c        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .data.lfxo_precision
+                0x2000100e        0x2 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                0x20001010                . = ALIGN (0x4)
+                [!provide]                PROVIDE (__ram_func_section_start = .)
+ *(.ram)
+                [!provide]                PROVIDE (__ram_func_section_end = .)
+                0x20001010                . = ALIGN (0x4)
+                0x20001010                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                0x20001010                PROVIDE (__preinit_array_end = .)
+                0x20001010                . = ALIGN (0x4)
+                0x20001010                PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x20001010        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+                0x20001014                PROVIDE (__init_array_end = .)
+                0x20001014                . = ALIGN (0x4)
+                [!provide]                PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+ .fini_array    0x20001014        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+                [!provide]                PROVIDE (__fini_array_end = .)
+                0x20001018                . = ALIGN (0x4)
+                0x20001018                __data_end__ = .
+
+.tm_clone_table
+                0x20001018        0x0 load address 0x00001b7c
+ .tm_clone_table
+                0x20001018        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x20001018        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+
+.igot.plt       0x20001018        0x0 load address 0x00001b7c
+ .igot.plt      0x20001018        0x0 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.bss            0x20001018       0x24 load address 0x00001b7c
+                0x20001018                . = ALIGN (0x4)
+                0x20001018                __bss_start__ = .
+ *(SORT_BY_ALIGNMENT(.bss*))
+ .bss.object.0  0x20001018       0x18 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .bss._ZL7counter
+                0x20001030        0x4 ./app.o
+ .bss.__stdio_exit_handler
+                0x20001034        0x4 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x20001034                __stdio_exit_handler
+ .bss.completed.1
+                0x20001038        0x1 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ *(COMMON)
+                0x2000103c                . = ALIGN (0x4)
+ *fill*         0x20001039        0x3 
+                0x2000103c                __bss_end__ = .
+                0x2000103c                __ramfuncs_start__ = .
+                0x2000103c                __vma_ramfuncs_start__ = .
+                0x00001b7c                __lma_ramfuncs_start__ = (__etext + SIZEOF (.data))
+                0x00000000                __text_application_ram_offset__ = (. - __vma_ramfuncs_start__)
+
+text_application_ram
+                0x2000103c        0x0 load address 0x00001b7c
+                0x2000103c                . = ALIGN (0x4)
+                0x2000103c                __text_application_ram_start__ = .
+ *(text_application_ram)
+                0x2000103c                . = ALIGN (0x4)
+                0x2000103c                __text_application_ram_end__ = .
+                0x2000103c                . = ALIGN (0x4)
+                0x2000103c                __vma_ramfuncs_end__ = .
+                0x00001b7c                __lma_ramfuncs_end__ = ((__lma_ramfuncs_start__ + __text_application_ram_offset__) + SIZEOF (text_application_ram))
+                0x2000103c                __ramfuncs_end__ = .
+
+.heap           0x20001040      0x800
+                0x20001040                __HeapBase = .
+                0x20001040                __end__ = .
+                0x20001040                end = __end__
+                0x20001040                _end = __end__
+ *(.heap*)
+ .heap          0x20001040      0x800 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+                0x20020000                __HeapLimit = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0001efc0                __heap_size = (__HeapLimit - __HeapBase)
+                0x20020000                __ram_end__ = 0x20020000
+                0x00100000                __main_flash_end__ = 0x100000
+
+.internal_storage
+ *(.internal_storage*)
+
+.nvm
+ *(.simee*)
+                0x00100000                linker_nvm_end = __main_flash_end__
+                0x00100000                linker_nvm_begin = (linker_nvm_end - SIZEOF (.nvm))
+                0x00000000                linker_nvm_size = SIZEOF (.nvm)
+                0x00100000                linker_storage_end = linker_nvm_begin
+                0x00100000                __nvm3Base = linker_nvm_begin
+                0x00100000                linker_storage_begin = (linker_storage_end - SIZEOF (.internal_storage))
+                0x00000000                linker_storage_size = SIZEOF (.internal_storage)
+                0x00000001                ASSERT ((linker_storage_begin >= (__etext + SIZEOF (.data))), FLASH memory overflowed !)
+OUTPUT(textprint_cpp.axf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x29
+ .ARM.attributes
+                0x00000000       0x1d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001d       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x1b c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000065       0x2d ./app.o
+ .ARM.attributes
+                0x00000092       0x2d ./em_lcd.o
+ .ARM.attributes
+                0x000000bf       0x2d ./main.o
+ .ARM.attributes
+                0x000000ec       0x2d ./segmentlcd.o
+ .ARM.attributes
+                0x00000119       0x2d ./autogen/sl_board_default_init.o
+ .ARM.attributes
+                0x00000146       0x2d ./autogen/sl_device_init_clocks.o
+ .ARM.attributes
+                0x00000173       0x2d ./autogen/sl_event_handler.o
+ .ARM.attributes
+                0x000001a0       0x2d ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .ARM.attributes
+                0x000001cd       0x2d ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .ARM.attributes
+                0x000001fa       0x2d ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .ARM.attributes
+                0x00000227       0x2d ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .ARM.attributes
+                0x00000254       0x2d ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .ARM.attributes
+                0x00000281       0x2d ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .ARM.attributes
+                0x000002ae       0x2d ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .ARM.attributes
+                0x000002db       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .ARM.attributes
+                0x00000308       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .ARM.attributes
+                0x00000335       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .ARM.attributes
+                0x00000362       0x2d ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .ARM.attributes
+                0x0000038f       0x2d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .ARM.attributes
+                0x000003bc       0x2d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .ARM.attributes
+                0x000003e9       0x2d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .ARM.attributes
+                0x00000416       0x2d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .ARM.attributes
+                0x00000443       0x2d ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .ARM.attributes
+                0x00000470       0x2d ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+ .ARM.attributes
+                0x0000049d       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+ .ARM.attributes
+                0x000004ca       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x000004f7       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000524       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000551       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x0000057e       0x17 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .ARM.attributes
+                0x00000595       0x2d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtend.o
+ .ARM.attributes
+                0x000005c2       0x1d c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crtn.o
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 ./app.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 ./em_lcd.o
+ .comment       0x00000045       0x46 ./main.o
+ .comment       0x00000045       0x46 ./segmentlcd.o
+ .comment       0x00000045       0x46 ./autogen/sl_board_default_init.o
+ .comment       0x00000045       0x46 ./autogen/sl_device_init_clocks.o
+ .comment       0x00000045       0x46 ./autogen/sl_event_handler.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .comment       0x00000045       0x46 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_line_str
+                0x00000000      0x1c6
+ .debug_line_str
+                0x00000000       0xdf c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp/crt0.o
+ .debug_line_str
+                0x000000df       0xe7 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+
+.debug_info     0x00000000     0xc0c3
+ .debug_info    0x00000000      0x33a ./app.o
+ .debug_info    0x0000033a      0xfe2 ./em_lcd.o
+ .debug_info    0x0000131c       0xa4 ./main.o
+ .debug_info    0x000013c0     0x2151 ./segmentlcd.o
+ .debug_info    0x00003511       0x86 ./autogen/sl_board_default_init.o
+ .debug_info    0x00003597      0x576 ./autogen/sl_device_init_clocks.o
+ .debug_info    0x00003b0d      0x443 ./autogen/sl_event_handler.o
+ .debug_info    0x00003f50      0x525 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_info    0x00004475      0x2b6 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_info    0x0000472b      0x321 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_info    0x00004a4c      0x828 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_info    0x00005274       0x86 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_info    0x000052fa      0x306 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_info    0x00005600      0x205 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_info    0x00005805     0x2d75 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_info    0x0000857a     0x1172 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_info    0x000096ec     0x16c3 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_info    0x0000adaf      0x67f ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_info    0x0000b42e      0x18d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_info    0x0000b5bb      0x209 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_info    0x0000b7c4      0x206 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_info    0x0000b9ca      0x5bf ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_info    0x0000bf89       0xa7 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_info    0x0000c030       0x93 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_abbrev   0x00000000     0x2a1b
+ .debug_abbrev  0x00000000      0x14a ./app.o
+ .debug_abbrev  0x0000014a      0x3aa ./em_lcd.o
+ .debug_abbrev  0x000004f4       0x6d ./main.o
+ .debug_abbrev  0x00000561      0x36f ./segmentlcd.o
+ .debug_abbrev  0x000008d0       0x46 ./autogen/sl_board_default_init.o
+ .debug_abbrev  0x00000916      0x13c ./autogen/sl_device_init_clocks.o
+ .debug_abbrev  0x00000a52      0x1f3 ./autogen/sl_event_handler.o
+ .debug_abbrev  0x00000c45      0x1af ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_abbrev  0x00000df4      0x10b ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_abbrev  0x00000eff      0x1c8 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_abbrev  0x000010c7      0x246 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_abbrev  0x0000130d       0x6c ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_abbrev  0x00001379      0x143 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_abbrev  0x000014bc      0x11e ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_abbrev  0x000015da      0x4db ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_abbrev  0x00001ab5      0x33e ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_abbrev  0x00001df3      0x476 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_abbrev  0x00002269      0x27a ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_abbrev  0x000024e3      0x107 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_abbrev  0x000025ea      0x11a ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_abbrev  0x00002704      0x105 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_abbrev  0x00002809      0x15a ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_abbrev  0x00002963       0x5c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_abbrev  0x000029bf       0x5c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_loc      0x00000000     0x71ed
+ .debug_loc     0x00000000       0x64 ./app.o
+ .debug_loc     0x00000064     0x179e ./em_lcd.o
+ .debug_loc     0x00001802       0x20 ./main.o
+ .debug_loc     0x00001822     0x15a5 ./segmentlcd.o
+ .debug_loc     0x00002dc7       0x20 ./autogen/sl_device_init_clocks.o
+ .debug_loc     0x00002de7       0x4d ./autogen/sl_event_handler.o
+ .debug_loc     0x00002e34      0x24a ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_loc     0x0000307e       0x2c ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_loc     0x000030aa       0x8e ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_loc     0x00003138       0xae ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_loc     0x000031e6       0x2a ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_loc     0x00003210      0x118 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_loc     0x00003328       0xa9 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_loc     0x000033d1     0x29db ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_loc     0x00005dac      0x926 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_loc     0x000066d2      0x847 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_loc     0x00006f19      0x17f ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_loc     0x00007098       0x2c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_loc     0x000070c4       0x2c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_loc     0x000070f0       0x2c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_loc     0x0000711c       0x79 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_loc     0x00007195       0x2c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_loc     0x000071c1       0x2c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_aranges  0x00000000      0x888
+ .debug_aranges
+                0x00000000       0x28 ./app.o
+ .debug_aranges
+                0x00000028       0x90 ./em_lcd.o
+ .debug_aranges
+                0x000000b8       0x20 ./main.o
+ .debug_aranges
+                0x000000d8       0xa8 ./segmentlcd.o
+ .debug_aranges
+                0x00000180       0x20 ./autogen/sl_board_default_init.o
+ .debug_aranges
+                0x000001a0       0x20 ./autogen/sl_device_init_clocks.o
+ .debug_aranges
+                0x000001c0       0x60 ./autogen/sl_event_handler.o
+ .debug_aranges
+                0x00000220       0x70 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_aranges
+                0x00000290       0x28 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_aranges
+                0x000002b8       0x28 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_aranges
+                0x000002e0       0x68 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_aranges
+                0x00000348       0x20 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_aranges
+                0x00000368       0x68 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_aranges
+                0x000003d0       0x30 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_aranges
+                0x00000400      0x180 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_aranges
+                0x00000580       0xe8 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_aranges
+                0x00000668       0xe8 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_aranges
+                0x00000750       0x78 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_aranges
+                0x000007c8       0x20 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_aranges
+                0x000007e8       0x20 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_aranges
+                0x00000808       0x20 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_aranges
+                0x00000828       0x20 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_aranges
+                0x00000848       0x20 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_aranges
+                0x00000868       0x20 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_ranges   0x00000000      0xc78
+ .debug_ranges  0x00000000       0x30 ./app.o
+ .debug_ranges  0x00000030      0x138 ./em_lcd.o
+ .debug_ranges  0x00000168       0x10 ./main.o
+ .debug_ranges  0x00000178      0x120 ./segmentlcd.o
+ .debug_ranges  0x00000298       0x10 ./autogen/sl_board_default_init.o
+ .debug_ranges  0x000002a8       0x10 ./autogen/sl_device_init_clocks.o
+ .debug_ranges  0x000002b8       0x50 ./autogen/sl_event_handler.o
+ .debug_ranges  0x00000308       0x60 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_ranges  0x00000368       0x18 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_ranges  0x00000380       0x80 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_ranges  0x00000400       0x88 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_ranges  0x00000488       0x10 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_ranges  0x00000498       0x58 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_ranges  0x000004f0       0x20 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_ranges  0x00000510      0x300 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_ranges  0x00000810      0x1a0 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_ranges  0x000009b0      0x1b8 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_ranges  0x00000b68       0x68 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_ranges  0x00000bd0       0x10 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_ranges  0x00000be0       0x10 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_ranges  0x00000bf0       0x10 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_ranges  0x00000c00       0x58 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_ranges  0x00000c58       0x10 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_ranges  0x00000c68       0x10 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_line     0x00000000     0x7ab0
+ .debug_line    0x00000000      0x243 ./app.o
+ .debug_line    0x00000243      0xb9c ./em_lcd.o
+ .debug_line    0x00000ddf      0x106 ./main.o
+ .debug_line    0x00000ee5      0xc91 ./segmentlcd.o
+ .debug_line    0x00001b76       0x55 ./autogen/sl_board_default_init.o
+ .debug_line    0x00001bcb      0x292 ./autogen/sl_device_init_clocks.o
+ .debug_line    0x00001e5d      0x49a ./autogen/sl_event_handler.o
+ .debug_line    0x000022f7      0x448 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_line    0x0000273f      0x1f0 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_line    0x0000292f      0x2eb ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_line    0x00002c1a      0x45c ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_line    0x00003076       0xa1 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_line    0x00003117      0x1a1 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_line    0x000032b8      0x2ea ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_line    0x000035a2     0x1d6e ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_line    0x00005310      0xa59 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_line    0x00005d69      0xbf5 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_line    0x0000695e      0x4e1 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_line    0x00006e3f      0x24a ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_line    0x00007089      0x2b8 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_line    0x00007341      0x251 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_line    0x00007592      0x32d ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_line    0x000078bf       0xf4 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_line    0x000079b3       0xfd ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+
+.debug_str      0x00000000     0x3bf1
+ .debug_str     0x00000000      0x48b ./app.o
+                                0x4e9 (size before relaxing)
+ .debug_str     0x0000048b      0x8a2 ./em_lcd.o
+                                0x9a0 (size before relaxing)
+ .debug_str     0x00000d2d       0x39 ./main.o
+                                0x1ab (size before relaxing)
+ .debug_str     0x00000d66      0x6ab ./segmentlcd.o
+                                0xf92 (size before relaxing)
+ .debug_str     0x00001411       0x39 ./autogen/sl_board_default_init.o
+                                0x1d0 (size before relaxing)
+ .debug_str     0x0000144a       0xec ./autogen/sl_device_init_clocks.o
+                                0x650 (size before relaxing)
+ .debug_str     0x00001536      0x231 ./autogen/sl_event_handler.o
+                                0x43f (size before relaxing)
+ .debug_str     0x00001767      0x4b7 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+                                0x6c0 (size before relaxing)
+ .debug_str     0x00001c1e       0x52 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+                                0x4c7 (size before relaxing)
+ .debug_str     0x00001c70      0x161 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+                                0x313 (size before relaxing)
+ .debug_str     0x00001dd1      0x216 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+                                0x553 (size before relaxing)
+ .debug_str     0x00001fe7       0x54 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+                                0x17b (size before relaxing)
+ .debug_str     0x0000203b       0xae ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+                                0x25b (size before relaxing)
+ .debug_str     0x000020e9       0xf3 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+                                0x2b5 (size before relaxing)
+ .debug_str     0x000021dc      0x9c6 ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+                               0x134b (size before relaxing)
+ .debug_str     0x00002ba2      0x5ce ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+                                0x89e (size before relaxing)
+ .debug_str     0x00003170      0x522 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+                                0xdc2 (size before relaxing)
+ .debug_str     0x00003692      0x21c ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+                                0x747 (size before relaxing)
+ .debug_str     0x000038ae       0x71 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+                                0x2cc (size before relaxing)
+ .debug_str     0x0000391f       0xbe ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+                                0x33e (size before relaxing)
+ .debug_str     0x000039dd       0xd0 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+                                0x399 (size before relaxing)
+ .debug_str     0x00003aad       0x82 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+                                0x594 (size before relaxing)
+ .debug_str     0x00003b2f       0x5c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+                                0x1d1 (size before relaxing)
+ .debug_str     0x00003b8b       0x66 ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+                                0x1fe (size before relaxing)
+
+.debug_frame    0x00000000     0x1568
+ .debug_frame   0x00000000       0x4c ./app.o
+ .debug_frame   0x0000004c      0x194 ./em_lcd.o
+ .debug_frame   0x000001e0       0x28 ./main.o
+ .debug_frame   0x00000208      0x224 ./segmentlcd.o
+ .debug_frame   0x0000042c       0x20 ./autogen/sl_board_default_init.o
+ .debug_frame   0x0000044c       0x28 ./autogen/sl_device_init_clocks.o
+ .debug_frame   0x00000474       0xb0 ./autogen/sl_event_handler.o
+ .debug_frame   0x00000524      0x100 ./gecko_sdk_4.5.0/hardware/board/src/sl_board_control_gpio.o
+ .debug_frame   0x00000624       0x3c ./gecko_sdk_4.5.0/hardware/board/src/sl_board_init.o
+ .debug_frame   0x00000660       0x38 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/startup_efm32gg.o
+ .debug_frame   0x00000698       0xb8 ./gecko_sdk_4.5.0/platform/Device/SiliconLabs/EFM32GG/Source/system_efm32gg.o
+ .debug_frame   0x00000750       0x20 ./gecko_sdk_4.5.0/platform/common/src/sl_assert.o
+ .debug_frame   0x00000770       0xb0 ./gecko_sdk_4.5.0/platform/common/src/sl_syscalls.o
+ .debug_frame   0x00000820       0x40 ./gecko_sdk_4.5.0/platform/common/toolchain/src/sl_memory.o
+ .debug_frame   0x00000860      0x4cc ./gecko_sdk_4.5.0/platform/emlib/src/em_cmu.o
+ .debug_frame   0x00000d2c      0x240 ./gecko_sdk_4.5.0/platform/emlib/src/em_core.o
+ .debug_frame   0x00000f6c      0x248 ./gecko_sdk_4.5.0/platform/emlib/src/em_emu.o
+ .debug_frame   0x000011b4       0xe0 ./gecko_sdk_4.5.0/platform/emlib/src/em_system.o
+ .debug_frame   0x00001294       0x28 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_emu_s0.o
+ .debug_frame   0x000012bc       0x28 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_hfxo_s0.o
+ .debug_frame   0x000012e4       0x2c ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_lfxo_s0.o
+ .debug_frame   0x00001310       0x28 ./gecko_sdk_4.5.0/platform/service/device_init/src/sl_device_init_nvic.o
+ .debug_frame   0x00001338       0x2c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_init.o
+ .debug_frame   0x00001364       0x2c ./gecko_sdk_4.5.0/platform/service/system/src/sl_system_process_action.o
+ .debug_frame   0x00001390       0x20 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-abs.o)
+ .debug_frame   0x000013b0       0x28 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x000013d8      0x144 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x0000151c       0x20 c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x0000153c       0x2c c:/siliconlabs/simplicitystudio/v5/developer/toolchains/gnu_arm/12.2.rel1_2023.7/bin/../lib/gcc/arm-none-eabi/12.2.1/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
